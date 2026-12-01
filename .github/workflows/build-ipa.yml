@@ -27,6 +27,7 @@ jobs:
           name: NinebotKey-unsigned-ipa
           path: build/NinebotKey-unsigned.ipa
           if-no-files-found: error
+          
 
       - name: 失败时导出日志
         if: failure()
